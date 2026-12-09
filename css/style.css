@@ -1054,13 +1054,17 @@ p.intro a {
  {
     color: #c02b0a !important;
 }
-.title-block a, .wp-block-group.has-light-gray-background-color a {
+.title-block a, .wp-block-group.has-light-gray-background-color a, td a {
     font-family: "IBM Plex medium";
     color: #0021a5;
     text-decoration: none;
 }
-.title-block a:hover, .wp-block-group.has-light-gray-background-color a:hover {
+.title-block a:hover, .wp-block-group.has-light-gray-background-color a:hover, td a:hover {
     text-decoration: underline;
+    color: #000;
+}
+a.wp-block-file__button.wp-element-button { /*pdf embed button*/
+    color: #fff;
 }
 /* more gravity forms fixes (remove bullets, un-indent, style submit button) */
 
