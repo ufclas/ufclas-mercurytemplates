@@ -1173,3 +1173,8 @@ section.faculty-bio.light a {
 :where(.wp-block-group.has-background) {
     padding: 1.25em 2.375em;
 }
+
+/* make faculty bio block pics work at original aspect ratio */
+.faculty-page .faculty-listing-item .faculty-listing-img img {
+    aspect-ratio: unset !important;
+}
